@@ -17,3 +17,5 @@ kopling hidrolik brembo<br>
 ![kopling hidrolik brembo](https://s2.bukalapak.com/img/2031026581/w-300/IMG_20171025_WA0003_scaled.jpg)<br>
 Lampu Sen Tempel LED JPA<br>
 ![Lampu Sen Tempel LED JPA](https://s3.bukalapak.com/img/309197474/w-300/Lampu_Sen_Tempel_LED_JPA_Lampu_Sein_Tempel_LED_JPA.jpg)<br>
+striping lis velg<b>
+![striping velg](https://s2.bukalapak.com/img/2011936231/w-300/IMG_20170624_WA0003_scaled.jpg)
