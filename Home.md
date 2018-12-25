@@ -11,3 +11,7 @@ Cover Lampu<br>
 ![Cover Lampu](https://s0.bukalapak.com/img/0225586913/w-300/20180902_012533.jpg)<br>
 selang oli<br>
 ![selang oli](https://s3.bukalapak.com/img/8181462934/w-300/selang_oli_garden_serat_monel_cnc.jpg)<br>
+arm extention<br>
+![arm_extention](https://s1.bukalapak.com/img/6438259912/w-300/arm_extention_aksesoris_anting_swing_arm_cnc_motor_sport___b.jpg)<br>
+kopling hidrolik brembo<br>
+![kopling hidrolik brembo](https://s2.bukalapak.com/img/2031026581/w-300/IMG_20171025_WA0003_scaled.jpg)<br>
