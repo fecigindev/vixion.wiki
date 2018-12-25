@@ -23,3 +23,6 @@ Foot Step Jalu Underbone<br>
 ![Foot Step Jalu Underbone](https://s4.bukalapak.com/img/9651913732/w-300/Foot_Step_Jalu_Underbone.jpg)<br>
 step underbone<br>
 ![step underbone](https://s1.bukalapak.com/img/632736896/w-300/step_underbone_vixion.jpg)<br>
+swing arm bpro stabilizer bawah bolong vixion new r 15<br>
+![](https://s3.bukalapak.com/img/3003597174/w-300/IMG_20181212_143616_scaled.jpg)<br>
+
