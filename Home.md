@@ -8,4 +8,4 @@ stang 15 drajat <br>
 tabung radiator/oli samping<br>
 ![tabung radiator/oli samping](https://s3.bukalapak.com/img/346233423/w-300/IMG_20160430_130740_scaled_scaled.jpg)
 Cover Lampu<br>
-![Cover Lampu](https://s0.bukalapak.com/img/0225586913/w-300/20180902_012533.jpg)
+![Cover Lampu](https://s0.bukalapak.com/img/0225586913/w-300/20180902_012533.jpg)<br>
